@@ -1,0 +1,5 @@
+# IAR Embedded Workbench build outputs and local IDE state
+Debug/
+Release/
+settings/
+*.dep
